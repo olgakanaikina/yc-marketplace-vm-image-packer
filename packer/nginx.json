@@ -3,7 +3,8 @@
      "service_account_key_file": "{{env `YC_ACCOUNT_KEY_FILE`}}",
      "folder_id": "{{env `YC_FOLDER_ID`}}",
      "subnet_id": "{{env `YC_SUBNET_ID`}}",
-     "disk_type": "network-ssd"
+     "disk_type": "network-ssd",
+     "zone": "{{env `YC_ZONE`}}"
   },
   "builders": [
     {
@@ -11,6 +12,7 @@
       "service_account_key_file" :  "{{user `service_account_key_file`}}",
       "folder_id": "{{user `folder_id`}}",
       "subnet_id": "{{user `subnet_id`}}",
+      "zone": "{{user `zone`}}",
 
       "image_name":        "debian-11-nginx-{{isotime | clean_resource_name}}",
       "image_family":      "debian-11-nginx",

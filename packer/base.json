@@ -12,7 +12,7 @@
       "service_account_key_file" :  "{{user `service_account_key_file`}}",
       "folder_id": "{{user `folder_id`}}",
       "subnet_id": "{{user `subnet_id`}}",
-     "zone": "{{user `zone`}}",
+      "zone": "{{user `zone`}}",
 
       "image_name":   "debian-11-base-{{isotime | clean_resource_name}}",
       "image_family": "debian-11-base",
